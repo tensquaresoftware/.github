@@ -40,8 +40,12 @@ Current projects (Matrix-Control is the flagship right now):
 
 These projects are developed in my spare time, alongside my work as an instructional designer. Sponsorship helps cover development tooling (including Cursor) and keeps the work going.
 
+Prefer a one-off tip? You can also support via Buy Me a Coffee:
+https://buymeacoffee.com/tensquaresoftware
+
 Every contribution is genuinely appreciated — thank you! 💛
 ```
+
 
 ---
 

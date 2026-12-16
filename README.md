@@ -3,6 +3,7 @@
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=for-the-badge)](LICENSE)
 [![Sponsor](https://img.shields.io/badge/Sponsor-Ten%20Square%20Software-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/tensquaresoftware)
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/tensquaresoftware?logo=github-sponsors&logoColor=white&label=Sponsors&style=for-the-badge&color=ff69b4)](https://github.com/sponsors/tensquaresoftware)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-tensquaresoftware-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/tensquaresoftware)
 
 Default **community health files** for [Ten Square Software](https://github.com/tensquaresoftware) open source projects.
 
@@ -27,7 +28,7 @@ GitHub automatically applies these defaults to every **public** repository on th
 
 | File | Purpose |
 |------|---------|
-| [`FUNDING.yml`](FUNDING.yml) | Sponsor button on repository pages (links to [GitHub Sponsors](https://github.com/sponsors/tensquaresoftware)) |
+| [`FUNDING.yml`](FUNDING.yml) | Sponsor button on repository pages ([GitHub Sponsors](https://github.com/sponsors/tensquaresoftware) + [Buy Me a Coffee](https://buymeacoffee.com/tensquaresoftware)) |
 
 More community files (issue templates, code of conduct, etc.) may be added here over time.
 
@@ -37,7 +38,7 @@ More community files (issue templates, code of conduct, etc.) may be added here 
 
 Ten Square Software projects are built in my spare time, alongside my day job as an instructional designer. [Cursor](https://cursor.com) has been a key part of my workflow for building tools like **Matrix-Control**, **Luthier**, **Unitor Win64 Driver**, **Program Changer**, and **Sparkay**.
 
-If you find these projects useful, consider [sponsoring on GitHub](https://github.com/sponsors/tensquaresoftware) — every contribution helps cover tooling costs and keeps development going.
+If you find these projects useful, consider [sponsoring on GitHub](https://github.com/sponsors/tensquaresoftware) or [buying me a coffee](https://buymeacoffee.com/tensquaresoftware) — every contribution helps cover tooling costs and keeps development going.
 
 > 💛 Thank you to everyone who supports open source audio tooling!
 
